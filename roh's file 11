@@ -1,0 +1,19 @@
+import random
+
+def flip_coin():
+    result = random.choice(["Heads", "Tails"])
+    return result
+
+def main():
+    print("🪙 Coin Flip Simulator 🪙")
+    while True:
+        input("Press Enter to flip the coin...")
+        print(f"The coin shows: {flip_coin()}")
+        
+        again = input("Flip again? (y/n): ").lower()
+        if again != 'y':
+            print("Thanks for using the Coin Flip Simulator! 🎉")
+            break
+
+if __name__ == "__main__":
+    main()
